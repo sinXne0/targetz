@@ -1,0 +1,11 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+Name=TARGETZ
+Comment=Pentesting Target Manager
+Exec=/usr/bin/python3 /path/to/targetz/targetz.py
+Icon=/path/to/targetz/targetz.png
+Terminal=false
+Categories=Security;Network;Utility;
+StartupNotify=true
+StartupWMClass=Targetz
